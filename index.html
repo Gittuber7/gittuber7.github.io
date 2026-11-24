@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hmm :3</title>
+</head>
+<body>
+
+    <form onsubmit="showMessage(event)">
+        <label>Adınız ne?</label>
+        <input type="text" id="name" required>
+        <button type="submit">Gönder</button>
+    </form>
+
+    <h1 id="message"></h1>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            document.getElementById("message").innerText =
+                "Yalan söyleme eldarcım :3";
+        }
+    </script>
+
+</body>
+</html>
